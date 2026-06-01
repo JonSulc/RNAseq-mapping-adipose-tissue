@@ -4,7 +4,7 @@ RNA-seq alignment and gene-level count aggregation for C57BL/6J adipose tissue s
 
 ## Pipeline
 
-Alignment and QC are performed by the [Conterminator](https://gitlab.epfl.ch/abadreddine/conterminator) Nextflow pipeline, which runs STAR against the GRCm38.114 mouse reference genome and produces a per-sample `*_ReadsPerGene.out.tab`. Launch it with:
+Alignment and QC are performed by the [Conterminator](https://github.com/Z-Zen/Conterminator) Nextflow pipeline, which runs STAR against the GRCm38.114 mouse reference genome and produces a per-sample `*_ReadsPerGene.out.tab`. Launch it with:
 
 ```bash
 ./run_pipeline.sh
