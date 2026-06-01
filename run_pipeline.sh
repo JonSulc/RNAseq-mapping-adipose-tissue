@@ -1,0 +1,11 @@
+nextflow run main.nf \
+    -resume \
+    -profile singularity_hpc,slurm \
+    --singularity_path ~/conterminator/conterminator.sif \
+    --sample_sheet samples.tsv \
+    --outdir results \
+    --standard_references_dir refs \
+    --star_index_dir refs \
+    --strains_base_dir refs \
+    --contamination_blast_dbs blast_databases/ \
+    -bg &> results.log
